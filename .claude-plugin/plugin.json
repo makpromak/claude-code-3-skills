@@ -1,0 +1,16 @@
+{
+  "name": "makarypro-claude-code-3-skills",
+  "version": "2.0.0",
+  "description": "Three production Claude Code skills: Market Research Analyst, Anti-Slop Frontend UI, and Two-Agent 10-Point Blind QA Auditor.",
+  "author": {
+    "name": "Makariy Ivonchik (Makary Pro — AI Systems)",
+    "url": "https://www.youtube.com/@MakaryProAI"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/makpromak/claude-code-3-skills",
+  "skills": [
+    "skills/01-market-research-analyst",
+    "skills/02-anti-slop-frontend",
+    "skills/03-10-point-blind-qa"
+  ]
+}
