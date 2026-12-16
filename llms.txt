@@ -1,0 +1,6 @@
+# Claude Code 3 Core Skills — Market Research, Anti-Slop Frontend & 10-Point Blind QA
+
+> Starter pack of 3 battle-tested Claude Code / Cursor skills plus `blind-qa-check.sh` visual verification gate. Expanded into the full 50-skill registry at `makpromak/agent-skills`.
+
+- [GitHub Repository](https://github.com/makpromak/claude-code-3-skills): Run `bash install.sh`
+- [Full 50 Production AI Agent Skills Hub](https://makpromak.github.io): Auto-stack CLI, Cursor `.mdc` compiler & MCP skill router (`makpromak/agent-skills`).
