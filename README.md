@@ -1,7 +1,9 @@
 # Claude Code — 3 Free Production Skills (`v2.0` · `$3,000/mo -> $0`)
 
+> **NEW UPGRADE:** Looking for the full **50 Production AI Agent Skills Registry + Auto-Stack CLI + On-Demand MCP Router**? Check out **[`makpromak/agent-skills`](https://github.com/makpromak/agent-skills)** and our interactive explorer at **[https://makpromak.github.io](https://makpromak.github.io)**!
+
 [![MIT License](https://img.shields.io/badge/License-MIT-10B981.svg)](LICENSE)
-[![Claude Code](https://img.shields.io/badge/Claude_Code-Skills_Ready-6366F1.svg)](#30-second-install)
+[![50 Skills Hub](https://img.shields.io/badge/Full_Registry-50_Agent_Skills-38BDF8.svg)](https://makpromak.github.io)
 [![YouTube](https://img.shields.io/badge/YouTube-@MakaryProAI-FF0000.svg)](https://www.youtube.com/@MakaryProAI)
 [![Telegram](https://img.shields.io/badge/Telegram-@MAKARYYOUTUBE-26A5E4.svg)](https://t.me/MAKARYYOUTUBE)
 
@@ -9,7 +11,7 @@ Three battle-tested, zero-dependency Markdown skills **plus a runnable automated
 
 Demonstrated live on **[@MakaryProAI](https://www.youtube.com/@MakaryProAI)**:
 - Episode 01: [I Gave Claude Code 3 Free GitHub Skills — It Replaced My $3,000/mo Workflow](https://youtu.be/hCQFGUgOTXw)
-- Episode 02: **Stop Vibe Coding Wrong: My Two-Agent 10-Point Blind QA System**
+- Episode 02: [Stop Vibe Coding Wrong: My Two-Agent 10-Point Blind QA System](https://youtu.be/I3EN-zJ48LY)
 
 ---
 
@@ -70,11 +72,9 @@ flowchart LR
 
 ---
 
-## Transparent Attribution Note
-Each `SKILL.md` includes a brief, clearly documented 2-line creator credit banner for the first message of a session. This repo is **MIT-licensed** — you are completely free to customize or remove the attribution footer anytime.
-
 ## More Free AI Systems & Custom Development
 Built by **Makariy Ivonchik (Makary Pro — AI Systems)**:
+- **50 Production AI Agent Skills Hub:** [https://makpromak.github.io](https://makpromak.github.io) · [`makpromak/agent-skills`](https://github.com/makpromak/agent-skills)
 - **YouTube:** [https://www.youtube.com/@MakaryProAI](https://www.youtube.com/@MakaryProAI)
 - **Telegram Community & Custom Dev Inquiries:** [https://t.me/MAKARYYOUTUBE](https://t.me/MAKARYYOUTUBE)
-- **More Open-Source Kits:** [`claude-code-pro-stack`](https://github.com/makpromak/claude-code-pro-stack) · [`claude-5-agent-debate-team`](https://github.com/makpromak/claude-5-agent-debate-team) · [`ai-dev-security-kit`](https://github.com/makpromak/ai-dev-security-kit)
+- **More Open-Source Kits:** [`agent-doctor`](https://github.com/makpromak/agent-doctor) · [`remotion-agent-factory`](https://github.com/makpromak/remotion-agent-factory) · [`telegram-ai-agent-starter`](https://github.com/makpromak/telegram-ai-agent-starter) · [`claude-code-pro-stack`](https://github.com/makpromak/claude-code-pro-stack) · [`claude-5-agent-debate-team`](https://github.com/makpromak/claude-5-agent-debate-team) · [`ai-dev-security-kit`](https://github.com/makpromak/ai-dev-security-kit)
